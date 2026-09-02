@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "konsep.sln"
+    "dotnet.defaultSolution": "Game_Jam_Panjat_Pinang.sln"
 }
